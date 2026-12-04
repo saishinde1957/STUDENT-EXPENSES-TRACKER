@@ -1,0 +1,26 @@
+[
+    {
+        "amount": 50.0,
+        "category": "train",
+        "description": "okey",
+        "date": "04-12-2026 07:54 PM"
+    },
+    {
+        "amount": 50.0,
+        "category": "bus",
+        "description": "travel",
+        "date": "04-12-2026 08:18 PM"
+    },
+    {
+        "amount": 50.0,
+        "category": "bus",
+        "description": "travel",
+        "date": "04-12-2026 08:19 PM"
+    },
+    {
+        "amount": 50.0,
+        "category": "bus",
+        "description": "travel",
+        "date": "04-12-2026 08:23 PM"
+    }
+]
